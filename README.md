@@ -7,7 +7,7 @@ http://xml.kishou.go.jp/tec_material.html
 
 ## ファイルの説明
 
-気象庁で配布している jmaxml_20261118_Code.zip から生成しました。
+気象庁で配布している jmaxml_20261210_Code.zip から生成しました。
 
 * AreaCoastForecast-AreaCoastForecast.csv
 
@@ -51,7 +51,7 @@ http://xml.kishou.go.jp/tec_material.html
 
 * AreaInformationCityAreaForecastLocalM-AreaForecastLocalM(コード表).csv
 
-20261118_AreaInformationCity-AreaForecastLocalM.xlsx の「AreaForecastLocalM（コード表）」シート
+20261209_AreaInformationCity-AreaForecastLocalM.xlsx の「AreaForecastLocalM（コード表）」シート
 
 列:
 
@@ -79,7 +79,7 @@ http://xml.kishou.go.jp/tec_material.html
 
 * AreaInformationCityAreaForecastLocalM-AreaForecastLocalM(関係表竜巻注意情報).csv
 
-20261118_AreaInformationCity-AreaForecastLocalM.xlsx の「AreaForecastLocalM（関係表　竜巻注意情報」シート
+20261209_AreaInformationCity-AreaForecastLocalM.xlsx の「AreaForecastLocalM（関係表　竜巻注意情報」シート
 
 列:
 
@@ -92,7 +92,7 @@ http://xml.kishou.go.jp/tec_material.html
 
 * AreaInformationCityAreaForecastLocalM-AreaForecastLocalM(関係表警報注意報).csv
 
-20261118_AreaInformationCity-AreaForecastLocalM.xlsx の「AreaForecastLocalM（関係表　警報・注意報」シート
+20261209_AreaInformationCity-AreaForecastLocalM.xlsx の「AreaForecastLocalM（関係表　警報・注意報」シート
 
 列:
 
@@ -105,7 +105,7 @@ http://xml.kishou.go.jp/tec_material.html
 
 * AreaInformationCityAreaForecastLocalM-AreaInformationCity.csv
 
-20261118_AreaInformationCity-AreaForecastLocalM.xlsx の「AreaInformationCity」シート
+20261209_AreaInformationCity-AreaForecastLocalM.xlsx の「AreaInformationCity」シート
 
 列:
 
@@ -122,8 +122,8 @@ http://xml.kishou.go.jp/tec_material.html
 11. "指定河川洪水予報"で使用（1/0）
 12. "水位周知河川に関する情報"で使用（1/0）
 13. "気象解説情報"で使用（1/0）
-14. 地震津波関係の @name
-15. 地震津波関係のふりがな
+14. 地震関係の @name
+15. 地震関係のふりがな
 16. 火山関係の @name
 17. 火山関係のふりがな
 18. "噴火警報・予報"、"降灰予報"、"噴火速報"で使用（1/0）
@@ -132,6 +132,8 @@ http://xml.kishou.go.jp/tec_material.html
 21. 紫外線観測データのふりがな
 22. 大雨危険度通知の @name
 23. 大雨危険度通知のふりがな
+24. 津波関係の @name
+25. 津波関係のふりがな
 
 * AreaMarineAJ-AreaMarineA.csv
 
@@ -292,7 +294,9 @@ http://xml.kishou.go.jp/tec_material.html
 1. Code
 2. Name
 3. ふりがな
-4. 備考
+4. AreaDetail の Name
+5. AreaDetail のふりがな
+6. 備考
 
 * EarthquakeVolcano-34.csv
 
@@ -415,7 +419,7 @@ http://xml.kishou.go.jp/tec_material.html
 
 * ObservingPointByOthers-ObservingPointByOthers.csv
 
-20261118_ObservingPointByOthers.xlsx の「ObservingPointByOthers」シート
+20261210_ObservingPointByOthers.xlsx の「ObservingPointByOthers」シート
 
 列:
 
